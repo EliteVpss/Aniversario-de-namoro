@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#fff0f4">
+<title>Feliz aniversário, meu amor! 💗</title>
+<style>
+:root{--pink:#f48aa8;--deep:#b94b70;--cream:#fff8f6;--ink:#593746}
+*{box-sizing:border-box}
+body{margin:0;font-family:Georgia,'Times New Roman',serif;color:var(--ink);background:linear-gradient(145deg,#fff5f7,#ffe3eb 55%,#fff8f2);min-height:100vh;overflow-x:hidden}
+main{width:min(920px,92%);margin:auto;padding:38px 0 60px}
+.hero{text-align:center;padding:52px 20px 34px;position:relative}
+.eyebrow{font:600 .78rem Arial,sans-serif;letter-spacing:.22em;text-transform:uppercase;color:var(--deep)}
+h1{font-size:clamp(2.5rem,8vw,5.4rem);line-height:1.02;margin:18px 0;color:#a93f65;font-weight:normal}
+.subtitle{font-size:clamp(1.05rem,2.5vw,1.3rem);line-height:1.6;max-width:620px;margin:0 auto}
+.heart{font-size:2rem;display:inline-block;animation:pulse 1.4s infinite}
+@keyframes pulse{50%{transform:scale(1.2)}}
+.card{background:#ffffffc9;border:1px solid #fff;border-radius:28px;padding:clamp(24px,5vw,48px);box-shadow:0 18px 55px #a94e6a18;margin:22px 0}
+.card h2{text-align:center;color:#b94b70;font-weight:normal;font-size:2rem;margin:0 0 18px}
+.message{font-size:1.15rem;line-height:1.9;text-align:center;white-space:pre-line}
+.counter{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;text-align:center;margin-top:26px}
+.stat{background:#fff0f4;border-radius:18px;padding:18px 8px}
+.stat strong{display:block;color:#b94b70;font-size:1.6rem;font-weight:normal}
+.stat span{font: .76rem Arial,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:#946273}
+button{display:block;margin:26px auto 0;border:0;border-radius:999px;padding:15px 25px;background:#c9577b;color:white;font:600 1rem Arial,sans-serif;cursor:pointer;box-shadow:0 8px 20px #c9577b35;transition:.2s}
+button:hover{transform:translateY(-2px);background:#ad4267}
+.hidden-note{display:none;margin-top:22px;text-align:center;font-size:1.2rem;line-height:1.8;color:#a13f62}
+.hidden-note.show{display:block;animation:fade .8s ease}
+@keyframes fade{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+footer{text-align:center;padding:26px 10px;color:#966477;font-size:1rem}
+.float{position:fixed;bottom:-30px;color:#e78aa5;opacity:.55;pointer-events:none;animation:rise 9s linear infinite}
+@keyframes rise{to{transform:translateY(-110vh) rotate(25deg);opacity:0}}
+@media(max-width:520px){.counter{grid-template-columns:1fr}.stat{padding:12px}.hero{padding-top:35px}}
+</style>
+</head>
+<body>
+<main>
+  <header class="hero">
+    <div class="eyebrow">Um dia todinho especial para você</div>
+    <div class="heart">♡</div>
+    <h1>Feliz aniversário,<br>meu amor!</h1>
+    <p class="subtitle">Hoje o mundo comemora o seu nascimento, e eu comemoro a sorte de ter você na minha vida. 💗</p>
+  </header>
+
+  <section class="card">
+    <h2>Para a dona do meu coração</h2>
+    <p class="message">Meu amor, feliz aniversário! 🥹💕
+
+Que seu novo ciclo seja tão lindo quanto o seu sorriso e tão especial quanto você é para mim. Que nunca faltem motivos para sorrir, sonhos para realizar e carinho para aquecer seu coração.
+
+Sou muito feliz por compartilhar a vida com você. Já são 1 ano e 9 meses de nós, de carinho, aprendizados, momentos e histórias que guardo com muito amor.
+
+Que eu possa continuar ao seu lado, comemorando suas conquistas, cuidando de você e criando lembranças lindas. Você merece tudo de mais bonito que existe!
+
+Eu te amo. Feliz vida, minha princesa! ❤️</p>
+    <div class="counter">
+      <div class="stat"><strong>1 ano</strong><span>de amor</span></div>
+      <div class="stat"><strong>9 meses</strong><span>de nós</span></div>
+      <div class="stat"><strong>∞</strong><span>de carinho</span></div>
+    </div>
+    <button onclick="document.getElementById('surpresa').classList.toggle('show')">Clique para abrir uma surpresa 💌</button>
+    <div id="surpresa" class="hidden-note">Se eu pudesse escolher de novo, escolheria você. Hoje, amanhã e em todos os capítulos que ainda vamos viver. 💞</div>
+  </section>
+  <footer>Feito com muito amor, especialmente para você. <span class="heart">♥</span></footer>
+</main>
+<script>
+for(let i=0;i<14;i++){
+ const s=document.createElement('span');s.className='float';s.textContent=['♡','♥','✧'][i%3];
+ s.style.left=(Math.random()*100)+'vw';s.style.animationDelay=(Math.random()*9)+'s';
+ s.style.animationDuration=(7+Math.random()*7)+'s';s.style.fontSize=(14+Math.random()*20)+'px';
+ document.body.appendChild(s);
+}
+</script>
+</body>
+</html>
